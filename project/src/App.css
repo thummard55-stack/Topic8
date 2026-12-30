@@ -1,0 +1,74 @@
+
+body {
+  background: #f7f8fc;
+  font-family: Arial, sans-serif;
+}
+
+.product-card {
+  border-radius: 15px;
+  overflow: hidden;
+  transition: box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12) !important;
+}
+
+.product-image {
+  background: #eeeeff;
+  padding: 45px;
+  font-size: 65px;
+}
+
+.toast-message {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #212529;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 10px;
+  z-index: 2000;
+  white-space: nowrap;
+}
+
+.cart-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1040;
+}
+
+.cart-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 400px;
+  max-width: 90%;
+  height: 100vh;
+  padding: 25px;
+  z-index: 1050;
+  overflow-y: auto;
+}
+
+@media (max-width: 576px) {
+  .cart-drawer {
+    width: 90%;
+  }
+
+  .product-image {
+    font-size: 50px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
